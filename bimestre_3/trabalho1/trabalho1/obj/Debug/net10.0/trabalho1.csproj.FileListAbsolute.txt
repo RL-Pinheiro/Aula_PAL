@@ -1,0 +1,14 @@
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\trabalho1\trabalho1\bin\Debug\net10.0\trabalho1.exe
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\trabalho1\trabalho1\bin\Debug\net10.0\trabalho1.deps.json
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\trabalho1\trabalho1\bin\Debug\net10.0\trabalho1.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\trabalho1\trabalho1\bin\Debug\net10.0\trabalho1.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\trabalho1\trabalho1\bin\Debug\net10.0\trabalho1.pdb
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\trabalho1\trabalho1\obj\Debug\net10.0\trabalho1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\trabalho1\trabalho1\obj\Debug\net10.0\trabalho1.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\trabalho1\trabalho1\obj\Debug\net10.0\trabalho1.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\trabalho1\trabalho1\obj\Debug\net10.0\trabalho1.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\trabalho1\trabalho1\obj\Debug\net10.0\trabalho1.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\trabalho1\trabalho1\obj\Debug\net10.0\refint\trabalho1.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\trabalho1\trabalho1\obj\Debug\net10.0\trabalho1.pdb
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\trabalho1\trabalho1\obj\Debug\net10.0\trabalho1.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\trabalho1\trabalho1\obj\Debug\net10.0\ref\trabalho1.dll

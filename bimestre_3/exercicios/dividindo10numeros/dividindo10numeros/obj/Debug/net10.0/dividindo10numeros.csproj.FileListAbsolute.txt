@@ -1,0 +1,14 @@
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\dividindo10numeros\dividindo10numeros\bin\Debug\net10.0\dividindo10numeros.exe
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\dividindo10numeros\dividindo10numeros\bin\Debug\net10.0\dividindo10numeros.deps.json
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\dividindo10numeros\dividindo10numeros\bin\Debug\net10.0\dividindo10numeros.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\dividindo10numeros\dividindo10numeros\bin\Debug\net10.0\dividindo10numeros.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\dividindo10numeros\dividindo10numeros\bin\Debug\net10.0\dividindo10numeros.pdb
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\dividindo10numeros\dividindo10numeros\obj\Debug\net10.0\dividindo10numeros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\dividindo10numeros\dividindo10numeros\obj\Debug\net10.0\dividindo10numeros.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\dividindo10numeros\dividindo10numeros\obj\Debug\net10.0\dividindo10numeros.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\dividindo10numeros\dividindo10numeros\obj\Debug\net10.0\dividindo10numeros.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\dividindo10numeros\dividindo10numeros\obj\Debug\net10.0\dividindo10numeros.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\dividindo10numeros\dividindo10numeros\obj\Debug\net10.0\refint\dividindo10numeros.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\dividindo10numeros\dividindo10numeros\obj\Debug\net10.0\dividindo10numeros.pdb
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\dividindo10numeros\dividindo10numeros\obj\Debug\net10.0\dividindo10numeros.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\dividindo10numeros\dividindo10numeros\obj\Debug\net10.0\ref\dividindo10numeros.dll

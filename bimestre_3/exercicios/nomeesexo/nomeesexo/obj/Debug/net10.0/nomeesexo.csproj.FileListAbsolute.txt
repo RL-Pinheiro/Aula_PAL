@@ -1,0 +1,14 @@
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\nomeesexo\nomeesexo\bin\Debug\net10.0\nomeesexo.exe
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\nomeesexo\nomeesexo\bin\Debug\net10.0\nomeesexo.deps.json
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\nomeesexo\nomeesexo\bin\Debug\net10.0\nomeesexo.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\nomeesexo\nomeesexo\bin\Debug\net10.0\nomeesexo.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\nomeesexo\nomeesexo\bin\Debug\net10.0\nomeesexo.pdb
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\nomeesexo\nomeesexo\obj\Debug\net10.0\nomeesexo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\nomeesexo\nomeesexo\obj\Debug\net10.0\nomeesexo.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\nomeesexo\nomeesexo\obj\Debug\net10.0\nomeesexo.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\nomeesexo\nomeesexo\obj\Debug\net10.0\nomeesexo.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\nomeesexo\nomeesexo\obj\Debug\net10.0\nomeesexo.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\nomeesexo\nomeesexo\obj\Debug\net10.0\refint\nomeesexo.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\nomeesexo\nomeesexo\obj\Debug\net10.0\nomeesexo.pdb
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\nomeesexo\nomeesexo\obj\Debug\net10.0\nomeesexo.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\nomeesexo\nomeesexo\obj\Debug\net10.0\ref\nomeesexo.dll

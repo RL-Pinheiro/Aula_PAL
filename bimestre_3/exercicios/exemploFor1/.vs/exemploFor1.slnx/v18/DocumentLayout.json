@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fatec-ams-ds1\\Documents\\RayssaT2\\PAL\\bimestre_3\\exercicios\\exemploFor1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D96E3423-CC5D-47A4-8D02-0560D4D9BADE}|exemploFor1\\exemploFor1.csproj|c:\\users\\fatec-ams-ds1\\documents\\rayssat2\\pal\\bimestre_3\\exercicios\\exemplofor1\\exemplofor1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D96E3423-CC5D-47A4-8D02-0560D4D9BADE}|exemploFor1\\exemploFor1.csproj|solutionrelative:exemplofor1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fatec-ams-ds1\\Documents\\RayssaT2\\PAL\\bimestre_3\\exercicios\\exemploFor1\\exemploFor1\\Program.cs",
+              "RelativeDocumentMoniker": "exemploFor1\\Program.cs",
+              "ToolTip": "C:\\Users\\fatec-ams-ds1\\Documents\\RayssaT2\\PAL\\bimestre_3\\exercicios\\exemploFor1\\exemploFor1\\Program.cs",
+              "RelativeToolTip": "exemploFor1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T15:46:54.182Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

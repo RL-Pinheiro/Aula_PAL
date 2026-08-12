@@ -1,0 +1,14 @@
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\somade10num\somade10num\bin\Debug\net10.0\somade10num.exe
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\somade10num\somade10num\bin\Debug\net10.0\somade10num.deps.json
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\somade10num\somade10num\bin\Debug\net10.0\somade10num.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\somade10num\somade10num\bin\Debug\net10.0\somade10num.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\somade10num\somade10num\bin\Debug\net10.0\somade10num.pdb
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\somade10num\somade10num\obj\Debug\net10.0\somade10num.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\somade10num\somade10num\obj\Debug\net10.0\somade10num.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\somade10num\somade10num\obj\Debug\net10.0\somade10num.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\somade10num\somade10num\obj\Debug\net10.0\somade10num.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\somade10num\somade10num\obj\Debug\net10.0\somade10num.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\somade10num\somade10num\obj\Debug\net10.0\refint\somade10num.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\somade10num\somade10num\obj\Debug\net10.0\somade10num.pdb
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\somade10num\somade10num\obj\Debug\net10.0\somade10num.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\somade10num\somade10num\obj\Debug\net10.0\ref\somade10num.dll

@@ -1,0 +1,14 @@
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\do101a110\do101a110\bin\Debug\net10.0\do101a110.exe
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\do101a110\do101a110\bin\Debug\net10.0\do101a110.deps.json
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\do101a110\do101a110\bin\Debug\net10.0\do101a110.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\do101a110\do101a110\bin\Debug\net10.0\do101a110.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\do101a110\do101a110\bin\Debug\net10.0\do101a110.pdb
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\do101a110\do101a110\obj\Debug\net10.0\do101a110.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\do101a110\do101a110\obj\Debug\net10.0\do101a110.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\do101a110\do101a110\obj\Debug\net10.0\do101a110.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\do101a110\do101a110\obj\Debug\net10.0\do101a110.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\do101a110\do101a110\obj\Debug\net10.0\do101a110.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\do101a110\do101a110\obj\Debug\net10.0\refint\do101a110.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\do101a110\do101a110\obj\Debug\net10.0\do101a110.pdb
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\do101a110\do101a110\obj\Debug\net10.0\do101a110.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\do101a110\do101a110\obj\Debug\net10.0\ref\do101a110.dll

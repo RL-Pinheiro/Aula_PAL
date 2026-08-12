@@ -1,0 +1,14 @@
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\exemploFor2\exemploFor2\bin\Debug\net10.0\exemploFor2.exe
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\exemploFor2\exemploFor2\bin\Debug\net10.0\exemploFor2.deps.json
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\exemploFor2\exemploFor2\bin\Debug\net10.0\exemploFor2.runtimeconfig.json
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\exemploFor2\exemploFor2\bin\Debug\net10.0\exemploFor2.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\exemploFor2\exemploFor2\bin\Debug\net10.0\exemploFor2.pdb
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\exemploFor2\exemploFor2\obj\Debug\net10.0\exemploFor2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\exemploFor2\exemploFor2\obj\Debug\net10.0\exemploFor2.AssemblyInfoInputs.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\exemploFor2\exemploFor2\obj\Debug\net10.0\exemploFor2.AssemblyInfo.cs
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\exemploFor2\exemploFor2\obj\Debug\net10.0\exemploFor2.csproj.CoreCompileInputs.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\exemploFor2\exemploFor2\obj\Debug\net10.0\exemploFor2.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\exemploFor2\exemploFor2\obj\Debug\net10.0\refint\exemploFor2.dll
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\exemploFor2\exemploFor2\obj\Debug\net10.0\exemploFor2.pdb
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\exemploFor2\exemploFor2\obj\Debug\net10.0\exemploFor2.genruntimeconfig.cache
+C:\Users\fatec-ams-ds1\Documents\RayssaT2\PAL\bimestre_3\exercicios\exemploFor2\exemploFor2\obj\Debug\net10.0\ref\exemploFor2.dll
